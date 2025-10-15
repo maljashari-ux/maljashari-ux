@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I’m maljashari-ux!
 
-<!--
-**maljashari-ux/maljashari-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Student & Aspiring Developer
+I’ve been learning JavaScript for 2 and a half months, exploring the world of coding and building my skills day by day.
 
-Here are some ideas to get you started:
+### 🛠️ What I’m Into
+- **Lab Box:** I love tinkering with Lab Box kits—connecting wires and creating cool projects like cameras and more.
+- **MTB Enthusiast:** When I’m not coding, you’ll find me mountain biking on my Specialized bike, chasing trails and adventure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Journey
+I’m passionate about hands-on learning, whether I’m writing code or building physical gadgets. I’m always looking for new ways to combine technology and creativity.
+
+---
+
+Feel free to connect or check out my projects!
